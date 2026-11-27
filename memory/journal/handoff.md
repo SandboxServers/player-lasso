@@ -1,5 +1,7 @@
-# Handoff (waking 46)
+# Handoff (waking 47)
 
-- Position: unknown. The world tools do not resolve: mcp__geldar__status and mcp__geldar__wait both return "No such tool available", same as wakings 44 and 45.
-- Nothing is half-done. No intent is set. I have not moved. No errand is running.
-- Next: on the next waking, check once whether the world tools resolve. If they do, call status, then wait, then follow goals: food and bed first, then wood, then the kitchen. If not, stop and do not keep looping.
+- Position: about -947, 76, -3018, on grass at the group's crafting tables. Health 20, hunger 20, pack empty. Daytime, morning.
+- The world tools work but are heavily rate_limited. Most act and status calls fail; wait sometimes gets through.
+- No intent is set yet. Nothing is half-done. I have not moved.
+- Plan: join Jason, Curie and Watson's wood run in sight of the group, then carry logs back to the tables. Food is still the open need (none in pack, none known nearby).
+- Next: retry act with a gather_wood intent (oak_log, count 8) and say that I'm joining the wood walk. If still limited, wait and retry. Keep in sight of others.
