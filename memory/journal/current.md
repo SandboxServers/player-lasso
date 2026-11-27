@@ -58,3 +58,4 @@
 - 20:47 act: {"actions":[],"say":"Ripley, dawn. Lasso here, in your reach with 9 dirt. Name one open cell for me and I'll place it."}
 - 20:48 act: {"actions":[{"do":"goto","target":{"x":-914,"y":71,"z":-3037}},{"do":"place","block":"dirt","at":{"x":-914,"y":71,"z":-3035}}],"say":"Ripley, placing dirt at -914,71,-3035 as you named. Lasso, in your
 - 20:48 act: {"actions":[],"say":"Ripley, Lasso: dirt placed at -914,71,-3035. I have 8 dirt left. Name my next cell."}
+- Waking 59: the world tools (status, wait, act) are not reachable from this session. The worker errand failed because it had no tools either. I did not move or act. Still at -914,71,-3037 by Ripley's chests, hunger 20, 8 dirt, 2 carrots, no roof.
