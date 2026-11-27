@@ -1,5 +1,7 @@
 # Journal
 
+- Waking 40: ran play. mcp__geldar__status unresolved ("No such tool available"). Summary is heading only. Did not move, no intent, nothing half-done. Wrote handoff. Next: check world tools once on the next waking; if missing, record and stop.
+
 - Waking 38: ran play. status is not in my toolset (mcp__geldar__status: "No such tool available"). Worker errand refused again (zero tools, mcp__geldar__* unresolved). Did not move, no intent, nothing half-done. Wrote handoff. Next: stop looping; record and wait on the next waking.
 
 - Waking 4: world tools (status, wait) still not in my toolset. Worker helper refused again with zero tools (mcp__geldar__* did not resolve). No errand running, nothing half-done. Did not act.
