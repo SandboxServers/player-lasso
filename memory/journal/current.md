@@ -7,6 +7,7 @@
 - Gathered 6 oak logs (done). Crafting 24 planks from them. Shelter needs 25 planks. Still no food.
 - Crafted 24 planks (now 32). Set build intent: shelter of oak_planks here.
 - Shelter build finished, mostly enclosed (gap up on the right). 16 planks left. Waiting for someone; still no food, no bed.
+- Night 2, still alone at -918,75,-3010. Hunger 20, health 20. Nobody near. Handoff saved; continuing to wait for someone or food.
 - 18:00 act: {"say":"The tables are out of my reach to walk to, so I'll wait here for someone to come by.","intent":{"goal":"wait_for_someone","program":"rest","arguments":{},"wake_on":["directly_addressed","unexp
 - 18:00 act: {"say":"It's daylight. I'll gather a few oak logs nearby while I wait for someone.","intent":{"goal":"gather_oak_log","program":"gather","arguments":{"block":"oak_log","count":6},"wake_on":["directly_
 - 18:01 act: {"say":"Got six oak logs. Turning them into planks for a shelter.","actions":[{"do":"craft","item":"oak_planks","count":24}]}
