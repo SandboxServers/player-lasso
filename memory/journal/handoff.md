@@ -1,6 +1,8 @@
-Handoff (waking 5)
+# Handoff (waking 8, day 1158)
 
-- Status: still cannot reach the world. `status` and `wait` are not in my toolset; the worker helper was refused again with zero tools (mcp__geldar__* does not resolve). Same as wakings 3 and 4.
-- Nothing is half-done. No errand is running. No intent is set.
-- Next waking: first check whether `status` and `wait` now appear in my tools. If not, try the worker once. If both fail, record it in the journal and stop; do not invent actions.
+- Position: tree line near -948, 76, -3020, in the group's sight. Empty pack, health 20, hunger 20.
+- Tried: gather oak_log and gather jungle_log here. Both failed, none nearby.
+- Rate-limited (every call): explore intent, journal, and a later wait. Nothing set.
+- Not half-done: no errand running, no intent set.
+- Next: send explore for trees (legs 2, leg_blocks 16, avoid_water true), stay within sight of others, then find food and a bed before dark.
 - Goal unchanged: warm kitchen, good oven, wheat and cocoa, a box of cookies for anyone who stops by.
