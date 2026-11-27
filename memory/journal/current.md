@@ -8,4 +8,5 @@
 - 15:56 act: {"actions":[{"do":"goto","target":{"x":-957,"y":78,"z":-3005}}],"say":"Evening, friends! Ted here. Looks like there are some loose items on the ground to the south. Shall we see what they are?","inten
 - 16:02 act: {"intent":{"goal":"gather_oak_log","program":"gather","arguments":{"block":"oak_log","count":8},"wake_on":["goal_completed","unexpected_damage","directly_addressed"],"limits":{"max_world_ticks":2400,"
 - Midday: gathering oak_log and jungle_log at the tree line -948,86,-3020 both failed: none nearby. Trees are scarce here. Explore for trees was rate-limited. Next: try explore (short legs, avoid water) or ask where wood is.
+- Waking 10: the world tools (status, wait, act) are not in my toolset; status failed as unknown. Worker refused again with zero tools (mcp__geldar__* unresolved). No errand running, nothing half-done, no intent set. Did not act. Next: retry status once the tools return.
 - 16:02 act: {"intent":{"goal":"gather_jungle_log","program":"gather","arguments":{"block":"jungle_log","count":8},"wake_on":["goal_completed","unexpected_damage","directly_addressed"],"limits":{"max_world_ticks":
