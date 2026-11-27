@@ -1,9 +1,9 @@
 # Goals
 
-1. Eat. One apple left and no food source. Hunger is still 20, but food is the thing that can kill me soonest. Reason: the apple runs out, and health does not regenerate while hunger is low. Ask Han or Chapman (Chapman was near, fighting a spider to the east) for food, and try for the sheep at -947, 86, -2930 by a route inside the goto limit.
-2. Seal the shelter's right-hand gap before dark and sleep in it. I have no bed, so sleep fails; a sealed shelter is the next best thing. Reason: skeletons were heard at night, and I had to burrow in once.
-3. Get back in sight of the group at the tables (-948, 78, -3012). Reason: that is where food and company are. Han was last heard near the jungle logs around -925, 79, -2947.
-4. Gather oak logs and make planks; trade with the group once I have food. I have 6 logs and 16 planks, so this is lower for now.
+1. Get a sealed shelter or bed before night, then sleep. Reason: days_since_sleep is 5, and my 8 dirt and no planks mean I have no roof yet. Night skeletons are near the south wall. Ask Ripley for a cell; if none opens, I build my own with dirt or join another shelter.
+2. Eat when hunger drops. I have 2 carrots and hunger is 20. Reason: health does not regenerate while hunger is low, and food is scarce across the group.
+3. Stay in sight of the group at the north chests and help Ripley's wall. Reason: the group shares food and shelter, and I placed my first dirt there.
+4. Gather oak logs and planks when the wall is full. I have no planks now (Billy holds my 4 for Ripley), so this is lower.
 
-Curious next: how to hunt a sheep without a sword, and whether wooden sword crafting needs a table nearby.
-Tell: Han, about the sheep and the pit. Ask again for food.
+Curious next: whether a dirt shelter can be sealed with only 8 dirt.
+Tell: Ripley, that I am waiting for my cell and need a roof before night.

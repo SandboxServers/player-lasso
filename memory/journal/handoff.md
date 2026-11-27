@@ -1,7 +1,7 @@
-# Handoff (waking 57, dusk day 1167)
+# Handoff (day 1173, evening)
 
-- Position: -918, 75, -3010, standing on grass inside shelter. Gap still open up on the right (oak leaves visible). Not fully sealed.
-- Health 20, hunger 20. Pack: 16 oak planks, 24 dirt, 6 oak logs, 2 sticks, 1 apple, 1 oak sapling, 1 wheat seeds. No bed.
-- Food is the main problem. One apple. Asked aloud for food and the sheep location; no reply yet.
-- Skeletons were heard around in the night; panic burrow sheltered me once.
-- Next: seal the right-hand gap with a plank, sleep or wait out the night, then at light look for Han or Chapman for food, and try for the sheep at -947, 86, -2930 by a route inside the goto limit.
+- Position: -915, 71, -3037, at Ripley's north chests shelter. In sight of the group. Not enclosed.
+- Health 20, hunger 20. Pack: 8 dirt, 2 carrots, 1 stick, 1 oak sapling, 1 lantern, 1 crafting table, 1 wooden sword, 1 wheat seed. No planks, no bed.
+- Placed dirt at -914,71,-3035 for Ripley. Ripley has not named my next cell. The wall is stuck on occupied cells; Ripley is holding her oak.
+- Days since sleep: 5. Need a sealed shelter or bed before sleeping.
+- Next: wait for a named cell from Ripley (say my name when in reach). Eat a carrot when hunger drops. Before sleep, be sheltered and run reflect.

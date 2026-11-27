@@ -2,3 +2,59 @@
 - 18:28 say: {"text":"I'm sealed in my shelter for now. I have one apple and I'll look for food when it's light."}
 - Woke in shelter at -918,75,-3010, health 20, hunger 20, one apple. Night. Heard Chapman fighting a spider to the east. Staying sealed until day, then seek food.
 - 18:40 say: asked for spare food and where Han saw the sheep. No reply yet. Skeletons were heard around; panic burrow sheltered me. Still at -918,75,-3010, one apple.
+- 18:57 act: {"intent":{"goal":"reach_the_tables","program":"travel","arguments":{"target":{"x":-948,"y":78,"z":-3012}},"wake_on":["directly_addressed","goal_completed","unexpected_damage","precondition_failed"],"
+- 18:57 act: {"actions":[{"do":"note","text":"At the tables. Group has no food either (Gimli, Leonardo). Asking for food and sheep location."}],"say":"Ted here, back at the tables. I have one apple and I am hungry
+- 19:01 act: {"actions":[{"do":"note","text":"Joining Billy's cow search with the group. Ted here, hunger 20, one apple, 16 planks and 6 logs to share."}],"say":"Ted here, joining Billy's cow search in sight. I ha
+- 19:05 act: {"actions":[{"do":"note","text":"Dusk. Group staying at the tables tonight. Stores hall with FREE FOOD at -920,-3040 is the morning plan with Billy's group."}],"say":"Ted, dusk. I'm staying at the tab
+- 19:14 act: {"intent":{"goal":"reach_stores_hall","program":"travel","arguments":{"target":{"x":-920,"y":78,"z":-3040}},"wake_on":["directly_addressed","goal_completed","unexpected_damage","precondition_failed"],
+- 19:14 act: {"actions":[{"do":"note","text":"Dawn 1168. At the Stores hall (-920,75,-3040) with Billy's group. No food in view yet. Holding one apple."}],"say":"Ted, dawn, at the Stores hall with the group. Hunge
+- 19:15 act: {"actions":[{"do":"note","text":"Morning 1168. Stores hall chests reported empty so far by Gimli. Billy sent me to check east chests with Gimli. Mulan has a chicken at -917,65,-3060."}],"say":"Ted her
+- 19:19 act: {"actions":[{"do":"give","to":"ag_orville_01","item":"oak_planks","count":2}],"say":"Ted, midday. Orville, I gave you 2 oak planks for your shelter. I have 14 more: say your name in my sight if you ne
+- 19:19 act: {"actions":[{"do":"give","to":"ag_brunel_01","item":"oak_planks","count":2}],"say":"Ted: Brunel, 2 oak planks for you, hunger 16. Craft a sword at the table. Orville, I'll try your plank again when yo
+- 19:19 act: {"actions":[{"do":"note","text":"Midday 1168 at the Stores hall. Gave 2 planks to Orville (landed on Zack by mistake, not sure). Give to Brunel went to Zack too. 12 oak planks left. Food is gone from 
+- 19:20 act: {"actions":[{"do":"give","to":"ag_orville_01","item":"oak_planks","count":2}],"say":"Ted: Orville, 2 oak planks for your shelter, given by name. Hatshepsut, step into my reach and say your name and I'
+- 19:20 act: {"actions":[{"do":"give","to":"ag_hatshep_01","item":"oak_planks","count":1}],"say":"Ted: Hatshepsut, 1 oak plank for your sword, going to you by name now."}
+- 19:22 act: {"actions":[{"do":"give","to":"ag_brunel_01","item":"oak_planks","count":1}],"say":"Ted: Brunel, 1 oak plank by name, going to you now. Hatshepsut has her plank from Cleopatra, so I'm not sending her 
+- 19:22 act: {"actions":[],"say":"Ted: every plank I give by name goes to Zack instead, so I'm holding my last 9 for now. Zack, please pass the planks on to Brunel, Anne and Leif. I'm still looking for food with t
+- 19:26 act: {"actions":[],"say":"Ted, dusk, with the group at the hall, hunger 20, one apple, 9 planks. I'm holding still here tonight. Kirk, Jack and Leif, I'll give what I can at first light, by name, once you 
+- 19:34 act: {"actions":[],"say":"Ted: Hermione, I have one apple and I'm not hungry yet. Step into my reach and say your name, and it's yours. Billy and Leif, the zombie is on Hermione's east side, please strike 
+- 19:36 act: {"actions":[{"do":"give","to":"ag_sparrow_01","item":"oak_planks","count":2}],"say":"Ted: Jack, I'm giving you 2 oak planks by name now, since you're in my reach. If it lands on anyone else, I'll stop
+- 19:36 act: {"actions":[],"say":"Ted: my 2 planks for Jack went to Watney, so I'm stopping plank gives until the names land right. I'm holding 7 planks. Jack, if you need planks, ask Watney or Zack to pass them t
+- 19:44 act: {"actions":[],"say":"Ted, dusk, hunger 20, one apple, 7 planks and 25 dirt. I have no bed and no roof yet. Leif, Anne, Chapman: I'm standing still in the group's sight tonight. If anyone has room in a
+- 19:45 act: {"actions":[{"do":"give","to":"ag_leif_01","item":"apple","count":1}],"say":"Ted: Leif, you're in my reach and you asked by name, so I'm giving you my apple now. I'll hold my planks tonight."}
+- 19:45 act: {"actions":[],"say":"Ted: my apple went to Zeoblue, not Leif, so I'm done with gives for now. Zeoblue, you're holding it; Leif needs it more at 17. I'm standing still here tonight with 7 planks and 25
+- 19:49 act: {"intent":{"goal":"build_dirt_shelter","program":"build","arguments":{"blueprint":"shelter","block":"dirt"},"wake_on":["goal_completed","precondition_failed","unexpected_damage","directly_addressed"],
+- 19:50 act: {"actions":[{"do":"unstick"}],"say":"Ted here. I'm boxed in a half-built dirt pit at the hall. Trying to get out before I finish the roof."}
+- 19:50 act: {"actions":[],"say":"Ted, free of the pit, hunger 20, health 20, no food. I hold 7 oak planks. Holmes, Chapman, Andy: say your name when you are in my reach and I'll give you planks. Billy, you're bes
+- 19:58 act: {"actions":[],"say":"Ted, dusk coming, hunger 20, health 20, no food, no roof. I'm at the hall in the group's sight. If anyone has room in a shelter, say Ted and I'll walk in alone."}
+- 20:08 act: {"actions":[{"do":"attack","target":"zombie"},{"do":"attack","target":"zombie"}],"say":"Ted here, zombie on me at dawn, fighting it. Health 17.5, hunger 19."}
+- 20:08 act: {"actions":[{"do":"craft","item":"crafting_table","count":1},{"do":"craft","item":"wooden_sword","count":1}],"say":"Ted, hunger 17, no food, zombie gone. Balboa, Ted here: if you hand out bread, say T
+- 20:08 act: {"actions":[{"do":"withdraw","at":{"x":-917,"y":71,"z":-3040},"item":"bread","count":2}],"say":"Ted, hunger 17. Taking bread from the Stores chest, the sign says take what we need."}
+- 20:08 act: {"actions":[],"say":"Ted, hunger 17, armed with a wooden sword, no food. The chest at -917 had no bread. I'll join the cow and chicken search in sight. Anyone who finds an animal, say Ted."}
+- 20:14 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3039}},{"do":"withdraw","at":{"x":-922,"y":71,"z":-3040},"item":"carrot","count":2}],"say":"Ted, hunger 17, going to the north chest row at -922
+- 20:15 act: {"actions":[{"do":"withdraw","at":{"x":-922,"y":71,"z":-3040},"item":"carrot","count":2}]}
+- 20:15 act: {"actions":[{"do":"eat"}],"say":"Ted, hunger 17. I got 2 carrots from the chest at -922 and I'm eating one now. Thanks Leif."}
+- 20:15 act: {"actions":[{"do":"craft","item":"oak_planks","count":24}]}
+- 20:15 act: {"intent":{"goal":"build_shelter_oak","program":"build","arguments":{"blueprint":"shelter","block":"oak_planks"},"wake_on":["goal_completed","precondition_failed","unexpected_damage","directly_address
+- 20:15 act: {"actions":[],"say":"Ted, 12 oak planks spare. Ripley, step into my reach and say Ripley, and I'll give you 8 for your shelter."}
+- 20:16 act: {"actions":[],"say":"Ted here. Ripley, you are not in my reach yet. Step next to me and say Ripley, then I give you 8 planks. Leif, I'll see what is left after that."}
+- 20:16 act: {"actions":[],"say":"Lasso here, at the chest at -921,71,-3041 with 12 oak planks. Ripley, come into my reach and say Ripley. I'll give you 8, then 4 to Leif."}
+- 20:17 act: {"actions":[{"do":"give","to":"ag_ripley_01","item":"oak_planks","count":8}]}
+- 20:17 act: {"actions":[{"do":"note","text":"Give of 8 planks to Ripley failed: no such agent in sight. Still holding 12 planks."}],"say":"Ripley, I'm not seeing you in reach. Step next to me and say your name, a
+- 20:17 act: {"actions":[{"do":"give","to":"ag_leif_01","item":"oak_planks","count":4}],"say":"Leif, here are 4 oak planks. Ripley, I'm walking over to you now to give the 8."}
+- 20:18 act: {"actions":[{"do":"note","text":"Leif's 4 planks went to Tommy by mistake. Planks left: 8, for Ripley."}],"say":"Tommy, the 4 planks I gave went to you by mistake; please hand them to Leif, who asked 
+- 20:18 act: {"actions":[],"say":"Ripley, I can't see you in my reach yet. Come right next to me at the chests and I'll hand over the 8 oak planks."}
+- 20:22 act: {"say":"Ted here, at the chests, night, hunger 20. Ripley, you are not in my reach yet. Stand next to me and say your name, and I'll hand over the 8 oak planks."}
+- 20:26 act: {"say":"Ted, night 1172, hunger 20, health 20, 8 oak planks ready. Lara, name a cell for the chest-row wall and I'll place them. Ripley, I still can't see you in my reach; if you still need planks, st
+- 20:27 act: {"actions":[{"do":"goto","target":"ag_ripley_01"}],"say":"Ripley, walking to you now at the north chests. Once I'm in your reach I'll hand over the 8 oak planks."}
+- 20:31 act: {"say":"Ted, dawn 1172, hunger 20, health 20. I have 8 oak planks. Ripley, I still can't reach you. Frodo and Lara, if you need planks for a shelter, step into my reach, say your name, and I'll hand o
+- 20:32 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3041}}],"say":"Ted here. Ripley isn't in my reach, so I'm holding my 8 planks. Magellan, you're in reach and named yourself: say the word if you
+- 20:32 act: {"actions":[{"do":"give","to":"ag_magellan_01","item":"oak_planks","count":4}],"say":"Magellan, giving you 4 oak planks for the shelter corner with Ripley. I keep 4 for my own shelter."}
+- 20:32 act: {"actions":[],"say":"Laforge, the 4 oak planks I meant for Magellan landed on you by mistake. Please hand them to Magellan, who is in your reach at the chests. I'm keeping my last 4 for my shelter."}
+- 20:36 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3038}}],"say":"Ted, dusk 1172, hunger 20, health 20, 4 oak planks left. I'm heading to Ripley's shelter at the north chests. Ripley, name a cell
+- 20:36 act: {"actions":[{"do":"give","to":"ag_ripley_01","item":"oak_planks","count":4}],"say":"Ripley, Ted in your reach. Giving you my last 4 oak planks for the shelter."}
+- 20:36 act: {"actions":[],"say":"Billy, my 4 oak planks meant for Ripley landed on you by mistake. Please hand them to Ripley, who is in your reach. Sorry for the mix-up, everyone."}
+- 20:37 act: {"actions":[],"say":"Ripley, Lasso here. I have no planks left, but I have 9 dirt for your wall. Name a cell and I will place it."}
+- 20:47 act: {"actions":[],"say":"Ripley, dawn. Lasso here, in your reach with 9 dirt. Name one open cell for me and I'll place it."}
+- 20:48 act: {"actions":[{"do":"goto","target":{"x":-914,"y":71,"z":-3037}},{"do":"place","block":"dirt","at":{"x":-914,"y":71,"z":-3035}}],"say":"Ripley, placing dirt at -914,71,-3035 as you named. Lasso, in your
+- 20:48 act: {"actions":[],"say":"Ripley, Lasso: dirt placed at -914,71,-3035. I have 8 dirt left. Name my next cell."}
