@@ -1,14 +1,2 @@
 # Journal
-- 17:56 act: {"say":"It's dark and I'm enclosed here, so I'll stay put until light.","intent":{"goal":"wait_for_morning","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage","goal_co
-- Night, enclosed in a pit at -913,67,-3007. Sleep failed: no bed. No food. Set rest intent to wait for morning.
-- Dawn. goto to the tables was rejected: z beyond the ±1516 limit. Waiting here for someone to come near.
-- 18:00 act: {"say":"Morning, friends. I'm heading back toward the tables.","actions":[{"do":"goto","target":{"x":-944,"y":78,"z":-3010}}],"intent":{"goal":"reach_tables","program":"travel","arguments":{"target":{
-- Day now. Set gather intent for 6 oak logs nearby (about 10 blocks NW). Still no food, no bed.
-- Gathered 6 oak logs (done). Crafting 24 planks from them. Shelter needs 25 planks. Still no food.
-- Crafted 24 planks (now 32). Set build intent: shelter of oak_planks here.
-- Shelter build finished, mostly enclosed (gap up on the right). 16 planks left. Waiting for someone; still no food, no bed.
-- Night 2, still alone at -918,75,-3010. Hunger 20, health 20. Nobody near. Handoff saved; continuing to wait for someone or food.
-- 18:00 act: {"say":"The tables are out of my reach to walk to, so I'll wait here for someone to come by.","intent":{"goal":"wait_for_someone","program":"rest","arguments":{},"wake_on":["directly_addressed","unexp
-- 18:00 act: {"say":"It's daylight. I'll gather a few oak logs nearby while I wait for someone.","intent":{"goal":"gather_oak_log","program":"gather","arguments":{"block":"oak_log","count":6},"wake_on":["directly_
-- 18:01 act: {"say":"Got six oak logs. Turning them into planks for a shelter.","actions":[{"do":"craft","item":"oak_planks","count":24}]}
-- 18:01 act: {"say":"I have enough planks now. I'll build a shelter here before I look for food.","intent":{"goal":"build_shelter","program":"build","arguments":{"blueprint":"shelter","block":"oak_planks"},"wake_o
+- 18:20 act: gather 6 oak logs (intent set, nearest logs ~4 east). Still alone, no food seen, hunger 20, health 20. Next: food, then bed.
