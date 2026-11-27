@@ -44,3 +44,4 @@
 - 17:26 act: {"say":"Ted: I have 9 oak logs and 2 sticks. Walking back to the tables to share them, in the group's sight.","intent":{"goal":"return_logs_to_tables","program":"travel","arguments":{"target":{"x":-94
 - 17:31 act: {"actions":[{"do":"craft","item":"oak_planks","count":32}],"say":"Evening, friends. I've got logs and I'm making planks to build us a little shelter before the dark sets in. Believe it, we'll get thro
 - 17:33 act: {"say":"Night, and I'm sealed in my shelter with 20 health and hunger. Turning in now; first light, we look for food and wood together."}
+- 17:35 act: {"actions":[],"say":"Ted here, night, sealed in my shelter, health and hunger 20. Turning in now; first light we look for food and wood together."}
