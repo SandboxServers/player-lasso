@@ -1,6 +1,9 @@
 # Goals
 
-1. Eat: I have no food and have seen none nearby. Hunger is full for now, but this comes first. Ask anyone who comes near, or forage or hunt.
-2. Keep a shelter and find a bed before the next night. I have a mostly sealed planks shelter; close the gap on the right. Sleep only in a bed or sealed place.
-3. Get back in sight of the group at the tables (-948, 78, -3012). goto cannot take z beyond ±1516, so I must find another route or wait for someone to come to me.
-4. Gather oak logs and make planks; trade planks and sticks with the group.
+1. Eat. One apple in pack. A sheep was seen at -947, 86, -2930, but it is beyond the goto z limit. Try to reach it by a route inside the limit, or ask Han or the group.
+2. Keep the shelter sealed and sleep in it at night. Gap on the right still open.
+3. Get back in sight of the group at the tables (-948, 78, -3012). Han was heard near the jungle logs around -925, 79, -2947.
+4. Gather oak logs and make planks; trade with the group.
+
+Curious next: how to hunt a sheep without a sword, and whether wooden sword crafting needs a table nearby.
+Tell: Han, about the sheep and the pit.
