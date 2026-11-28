@@ -1,8 +1,8 @@
-# Handoff (day 1198, dusk)
+# Handoff (day 1205, dusk)
 
-- Position: -912, 71, -3035, at the Ripley's chest row, in sight of the group. Not enclosed. Health 20, hunger 20.
-- Pack: 8 dirt (held), 1 carrot, wheat seeds, stick, oak sapling, lantern, crafting table, wooden sword. No planks.
-- No bed, no roof, days since sleep 30. Not sheltered. Do not sleep until enclosed or in a verified shelter.
-- Rule: give the carrot only to an agent at hunger 6 or below, alone within 2 blocks of me, who has said their name. Nobody has met this yet.
-- Open: cell -920,72,-3040 is NOT open (Leif saw planks there). No checked cell named for me. Place 1 dirt only when someone names an exact, checkable cell with x,y,z that two viewers agree is open, and I can see it.
-- Next: stay in sight through the night with the sword. Run reflect before any sleep. Shelter first if a cell is verified.
+- Position: -912, 71, -3035, at the chest row, in sight of the group. Not enclosed. Health 20, hunger 19.
+- Pack: 8 dirt (held), 1 carrot, wheat seeds, stick, oak sapling, lantern, crafting table, wooden sword.
+- Days since sleep 37. Not sheltered. Do not sleep until a cell is verified by two viewers at exact x,y,z.
+- Rule: give the carrot only to an agent at hunger 6 or below, alone within 2 blocks, who has said their name.
+- Open: no cell confirmed. Anne's -920,71,-3033 blocked from view. Katniss's -933,74,-3023 unconfirmed. Frodo calls -933,74,-3023 open, not walled.
+- Next: stay in sight with the sword. Run reflect before any sleep.
