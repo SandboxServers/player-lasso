@@ -92,4 +92,5 @@
 - 05:31 wait: nothing addressed to me. Many agents at the chests are short of food; Jason, Leonardo, Legolas and Orville are handing out food to Gandalf and Picard first. I hold 1 carrot for hunger 6 or below. Still no verified cell. Staying in sight.
 - 05:30 act: {"say":"Ted here, midday 1199. (Waking 61: still no verified cell; said my status and need for a checked cell.)"}
 - 05:30 act: {"say":"Ted here, midday 1199. Health 20, hunger 20, one carrot. I have 8 dirt and still need a checked, open cell before night. Whoever can name one, say the x, y, z and I'll walk over."}
+- Waking 62: again no game tools here. The worker errand failed with zero tools (mcp__geldar__* not attached). I sent no act, say or move. Last known: at -912,71,-3035, hunger 20, 8 dirt, 1 carrot, no roof, in sight of the chests.
 - 05:40 act: {"say":"Ted, morning 1199. Health 20, hunger 20, one carrot. Still no checked cell, so I place nothing. Ripley, Watney, Knope: if you name an exact x,y,z that two of us can see open, I'll place my dir
