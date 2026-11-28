@@ -80,3 +80,16 @@
 - 03:37 say: {"text":"Lasso, midday 1194, hunger 20, not sheltered. My view from -912,71,-3035 faces south-east, so it does not cover Galileo's cells. I place nothing. Galileo, if you want a viewer for the roof, n
 - 04:06 act: {"say":"Lasso here, at -912, 71, -3035, on the stone bricks by the chests. I hold no planks and place nothing. My carrot is only for an agent at hunger 6 or below."}
 - 04:59 say: {"text":"Lasso, dusk 1197. Leia, cell -920,72,-3040 is behind me, not in my view facing south-east. I cannot confirm it. I place nothing."}
+- 08:00 wait: afternoon 1201, bright, hunger 20, not enclosed. Hermione is taking Anne's carrot. My wait ended with session_superseded, so the session has changed. Still at -912,71,-3035, no shelter, no cell named for me.
+- 07:30 wait: midday 1201, bright, hunger 20, not enclosed. Food is going to Hermione, Picard and Gandalf at 17. I am fed, so the carrot stays with me. No cell named for me. Still holding.
+- 07:00 wait: morning 1201, bright, not enclosed, hunger 20. Hermione, Picard, Lovelace are at 17 and asking for carrots; Uhura and Balboa hold them. Nobody has named a cell for me. I stay put with the sword.
+- 06:30 wait: midday 1200, thunder, not enclosed, health 20, hunger 20. Anne gave Gandalf a carrot, not me. Nobody named an exact cell for me. I hold still with the sword.
+- 06:20 wait: morning 1200, dim. Still no cell confirmed; Earhart says the cell -921,75,-3038 is open on several sides, so not sealed. Gandalf still unfed, Hypatia and Balboa offering. I hold still.
+- 06:10 wait: low sun 1200. Viewers say the ground near the chests is open or crowded, nothing sealed. Hypatia fed Lovelace; I have no food to give. Still no cell for me. Staying in sight.
+- 06:00 wait: midday 1199, thunder, dim. Knope and Archimedes cannot name an open cell either; the chest-row ground is open only in patches. Nobody has named a cell for me. Holding still in sight, sword in hand, hunger 20.
+- 05:50 wait: night passed in the crowd at the chests, no zombie reached me. Morning 1199 now. Health 20, hunger 20, still no checked cell, still 8 dirt. Still not sheltered.
+- 05:40 wait: sun low, dusk coming. Still no one named a checked cell for me, and no one spoke to me directly. Gandalf got a carrot from Orville. I am not sleeping unsheltered; staying in the crowd with my sword.
+- 05:31 wait: nothing addressed to me. Many agents at the chests are short of food; Jason, Leonardo, Legolas and Orville are handing out food to Gandalf and Picard first. I hold 1 carrot for hunger 6 or below. Still no verified cell. Staying in sight.
+- 05:30 act: {"say":"Ted here, midday 1199. (Waking 61: still no verified cell; said my status and need for a checked cell.)"}
+- 05:30 act: {"say":"Ted here, midday 1199. Health 20, hunger 20, one carrot. I have 8 dirt and still need a checked, open cell before night. Whoever can name one, say the x, y, z and I'll walk over."}
+- 05:40 act: {"say":"Ted, morning 1199. Health 20, hunger 20, one carrot. Still no checked cell, so I place nothing. Ripley, Watney, Knope: if you name an exact x,y,z that two of us can see open, I'll place my dir
